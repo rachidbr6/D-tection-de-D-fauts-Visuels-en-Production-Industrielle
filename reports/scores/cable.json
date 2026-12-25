@@ -1,0 +1,1052 @@
+[
+ {
+  "file": "cable/test/bent_wire/000.png",
+  "defect_type": "bent_wire",
+  "label": 1,
+  "score": 3.4285,
+  "nok": true
+ },
+ {
+  "file": "cable/test/bent_wire/001.png",
+  "defect_type": "bent_wire",
+  "label": 1,
+  "score": 3.4362,
+  "nok": true
+ },
+ {
+  "file": "cable/test/bent_wire/002.png",
+  "defect_type": "bent_wire",
+  "label": 1,
+  "score": 3.7484,
+  "nok": true
+ },
+ {
+  "file": "cable/test/bent_wire/003.png",
+  "defect_type": "bent_wire",
+  "label": 1,
+  "score": 3.2703,
+  "nok": true
+ },
+ {
+  "file": "cable/test/bent_wire/004.png",
+  "defect_type": "bent_wire",
+  "label": 1,
+  "score": 3.8156,
+  "nok": true
+ },
+ {
+  "file": "cable/test/bent_wire/005.png",
+  "defect_type": "bent_wire",
+  "label": 1,
+  "score": 3.7457,
+  "nok": true
+ },
+ {
+  "file": "cable/test/bent_wire/006.png",
+  "defect_type": "bent_wire",
+  "label": 1,
+  "score": 3.6704,
+  "nok": true
+ },
+ {
+  "file": "cable/test/bent_wire/007.png",
+  "defect_type": "bent_wire",
+  "label": 1,
+  "score": 3.3822,
+  "nok": true
+ },
+ {
+  "file": "cable/test/bent_wire/008.png",
+  "defect_type": "bent_wire",
+  "label": 1,
+  "score": 3.061,
+  "nok": true
+ },
+ {
+  "file": "cable/test/bent_wire/009.png",
+  "defect_type": "bent_wire",
+  "label": 1,
+  "score": 3.9559,
+  "nok": true
+ },
+ {
+  "file": "cable/test/bent_wire/010.png",
+  "defect_type": "bent_wire",
+  "label": 1,
+  "score": 3.4713,
+  "nok": true
+ },
+ {
+  "file": "cable/test/bent_wire/011.png",
+  "defect_type": "bent_wire",
+  "label": 1,
+  "score": 4.191,
+  "nok": true
+ },
+ {
+  "file": "cable/test/bent_wire/012.png",
+  "defect_type": "bent_wire",
+  "label": 1,
+  "score": 3.6899,
+  "nok": true
+ },
+ {
+  "file": "cable/test/cable_swap/000.png",
+  "defect_type": "cable_swap",
+  "label": 1,
+  "score": 2.5547,
+  "nok": false
+ },
+ {
+  "file": "cable/test/cable_swap/001.png",
+  "defect_type": "cable_swap",
+  "label": 1,
+  "score": 2.73,
+  "nok": true
+ },
+ {
+  "file": "cable/test/cable_swap/002.png",
+  "defect_type": "cable_swap",
+  "label": 1,
+  "score": 2.7333,
+  "nok": true
+ },
+ {
+  "file": "cable/test/cable_swap/003.png",
+  "defect_type": "cable_swap",
+  "label": 1,
+  "score": 2.5615,
+  "nok": false
+ },
+ {
+  "file": "cable/test/cable_swap/004.png",
+  "defect_type": "cable_swap",
+  "label": 1,
+  "score": 2.6233,
+  "nok": true
+ },
+ {
+  "file": "cable/test/cable_swap/005.png",
+  "defect_type": "cable_swap",
+  "label": 1,
+  "score": 2.7707,
+  "nok": true
+ },
+ {
+  "file": "cable/test/cable_swap/006.png",
+  "defect_type": "cable_swap",
+  "label": 1,
+  "score": 2.511,
+  "nok": false
+ },
+ {
+  "file": "cable/test/cable_swap/007.png",
+  "defect_type": "cable_swap",
+  "label": 1,
+  "score": 2.6504,
+  "nok": true
+ },
+ {
+  "file": "cable/test/cable_swap/008.png",
+  "defect_type": "cable_swap",
+  "label": 1,
+  "score": 2.7315,
+  "nok": true
+ },
+ {
+  "file": "cable/test/cable_swap/009.png",
+  "defect_type": "cable_swap",
+  "label": 1,
+  "score": 2.6274,
+  "nok": true
+ },
+ {
+  "file": "cable/test/cable_swap/010.png",
+  "defect_type": "cable_swap",
+  "label": 1,
+  "score": 2.7371,
+  "nok": true
+ },
+ {
+  "file": "cable/test/cable_swap/011.png",
+  "defect_type": "cable_swap",
+  "label": 1,
+  "score": 2.5718,
+  "nok": false
+ },
+ {
+  "file": "cable/test/combined/000.png",
+  "defect_type": "combined",
+  "label": 1,
+  "score": 3.8189,
+  "nok": true
+ },
+ {
+  "file": "cable/test/combined/001.png",
+  "defect_type": "combined",
+  "label": 1,
+  "score": 3.6247,
+  "nok": true
+ },
+ {
+  "file": "cable/test/combined/002.png",
+  "defect_type": "combined",
+  "label": 1,
+  "score": 3.3117,
+  "nok": true
+ },
+ {
+  "file": "cable/test/combined/003.png",
+  "defect_type": "combined",
+  "label": 1,
+  "score": 3.3636,
+  "nok": true
+ },
+ {
+  "file": "cable/test/combined/004.png",
+  "defect_type": "combined",
+  "label": 1,
+  "score": 3.3068,
+  "nok": true
+ },
+ {
+  "file": "cable/test/combined/005.png",
+  "defect_type": "combined",
+  "label": 1,
+  "score": 3.6096,
+  "nok": true
+ },
+ {
+  "file": "cable/test/combined/006.png",
+  "defect_type": "combined",
+  "label": 1,
+  "score": 3.5883,
+  "nok": true
+ },
+ {
+  "file": "cable/test/combined/007.png",
+  "defect_type": "combined",
+  "label": 1,
+  "score": 3.1344,
+  "nok": true
+ },
+ {
+  "file": "cable/test/combined/008.png",
+  "defect_type": "combined",
+  "label": 1,
+  "score": 4.0895,
+  "nok": true
+ },
+ {
+  "file": "cable/test/combined/009.png",
+  "defect_type": "combined",
+  "label": 1,
+  "score": 3.0034,
+  "nok": true
+ },
+ {
+  "file": "cable/test/combined/010.png",
+  "defect_type": "combined",
+  "label": 1,
+  "score": 3.6253,
+  "nok": true
+ },
+ {
+  "file": "cable/test/cut_inner_insulation/000.png",
+  "defect_type": "cut_inner_insulation",
+  "label": 1,
+  "score": 2.7703,
+  "nok": true
+ },
+ {
+  "file": "cable/test/cut_inner_insulation/001.png",
+  "defect_type": "cut_inner_insulation",
+  "label": 1,
+  "score": 3.1387,
+  "nok": true
+ },
+ {
+  "file": "cable/test/cut_inner_insulation/002.png",
+  "defect_type": "cut_inner_insulation",
+  "label": 1,
+  "score": 2.7641,
+  "nok": true
+ },
+ {
+  "file": "cable/test/cut_inner_insulation/003.png",
+  "defect_type": "cut_inner_insulation",
+  "label": 1,
+  "score": 3.1096,
+  "nok": true
+ },
+ {
+  "file": "cable/test/cut_inner_insulation/004.png",
+  "defect_type": "cut_inner_insulation",
+  "label": 1,
+  "score": 3.2292,
+  "nok": true
+ },
+ {
+  "file": "cable/test/cut_inner_insulation/005.png",
+  "defect_type": "cut_inner_insulation",
+  "label": 1,
+  "score": 2.946,
+  "nok": true
+ },
+ {
+  "file": "cable/test/cut_inner_insulation/006.png",
+  "defect_type": "cut_inner_insulation",
+  "label": 1,
+  "score": 2.6916,
+  "nok": true
+ },
+ {
+  "file": "cable/test/cut_inner_insulation/007.png",
+  "defect_type": "cut_inner_insulation",
+  "label": 1,
+  "score": 3.2368,
+  "nok": true
+ },
+ {
+  "file": "cable/test/cut_inner_insulation/008.png",
+  "defect_type": "cut_inner_insulation",
+  "label": 1,
+  "score": 2.698,
+  "nok": true
+ },
+ {
+  "file": "cable/test/cut_inner_insulation/009.png",
+  "defect_type": "cut_inner_insulation",
+  "label": 1,
+  "score": 3.0209,
+  "nok": true
+ },
+ {
+  "file": "cable/test/cut_inner_insulation/010.png",
+  "defect_type": "cut_inner_insulation",
+  "label": 1,
+  "score": 3.0493,
+  "nok": true
+ },
+ {
+  "file": "cable/test/cut_inner_insulation/011.png",
+  "defect_type": "cut_inner_insulation",
+  "label": 1,
+  "score": 3.3676,
+  "nok": true
+ },
+ {
+  "file": "cable/test/cut_inner_insulation/012.png",
+  "defect_type": "cut_inner_insulation",
+  "label": 1,
+  "score": 2.9433,
+  "nok": true
+ },
+ {
+  "file": "cable/test/cut_inner_insulation/013.png",
+  "defect_type": "cut_inner_insulation",
+  "label": 1,
+  "score": 3.068,
+  "nok": true
+ },
+ {
+  "file": "cable/test/cut_outer_insulation/000.png",
+  "defect_type": "cut_outer_insulation",
+  "label": 1,
+  "score": 3.28,
+  "nok": true
+ },
+ {
+  "file": "cable/test/cut_outer_insulation/001.png",
+  "defect_type": "cut_outer_insulation",
+  "label": 1,
+  "score": 3.1028,
+  "nok": true
+ },
+ {
+  "file": "cable/test/cut_outer_insulation/002.png",
+  "defect_type": "cut_outer_insulation",
+  "label": 1,
+  "score": 3.126,
+  "nok": true
+ },
+ {
+  "file": "cable/test/cut_outer_insulation/003.png",
+  "defect_type": "cut_outer_insulation",
+  "label": 1,
+  "score": 2.6542,
+  "nok": true
+ },
+ {
+  "file": "cable/test/cut_outer_insulation/004.png",
+  "defect_type": "cut_outer_insulation",
+  "label": 1,
+  "score": 2.7169,
+  "nok": true
+ },
+ {
+  "file": "cable/test/cut_outer_insulation/005.png",
+  "defect_type": "cut_outer_insulation",
+  "label": 1,
+  "score": 3.1365,
+  "nok": true
+ },
+ {
+  "file": "cable/test/cut_outer_insulation/006.png",
+  "defect_type": "cut_outer_insulation",
+  "label": 1,
+  "score": 3.035,
+  "nok": true
+ },
+ {
+  "file": "cable/test/cut_outer_insulation/007.png",
+  "defect_type": "cut_outer_insulation",
+  "label": 1,
+  "score": 2.9436,
+  "nok": true
+ },
+ {
+  "file": "cable/test/cut_outer_insulation/008.png",
+  "defect_type": "cut_outer_insulation",
+  "label": 1,
+  "score": 2.9841,
+  "nok": true
+ },
+ {
+  "file": "cable/test/cut_outer_insulation/009.png",
+  "defect_type": "cut_outer_insulation",
+  "label": 1,
+  "score": 2.8878,
+  "nok": true
+ },
+ {
+  "file": "cable/test/good/000.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.2799,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/001.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.3415,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/002.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.3499,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/003.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.2293,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/004.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.3211,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/005.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.2845,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/006.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.2492,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/007.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.3679,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/008.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.3116,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/009.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.222,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/010.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.2013,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/011.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.2833,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/012.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.3057,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/013.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.4784,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/014.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.3885,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/015.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.3094,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/016.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.2805,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/017.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.2896,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/018.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.3126,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/019.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.4112,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/020.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.2398,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/021.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.4235,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/022.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.296,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/023.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.3052,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/024.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.2676,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/025.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.2486,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/026.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.2534,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/027.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.3966,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/028.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.3256,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/029.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.2808,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/030.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.512,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/031.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.3594,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/032.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.3135,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/033.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.4,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/034.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.5436,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/035.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.3207,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/036.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.3319,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/037.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.3088,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/038.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.3911,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/039.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.3255,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/040.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.3142,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/041.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.4612,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/042.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.3918,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/043.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.36,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/044.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.315,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/045.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.2297,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/046.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.2995,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/047.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.2861,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/048.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.2555,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/049.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.3979,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/050.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.2922,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/051.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.457,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/052.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.3521,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/053.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.2747,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/054.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.334,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/055.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.4929,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/056.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.4203,
+  "nok": false
+ },
+ {
+  "file": "cable/test/good/057.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.5536,
+  "nok": false
+ },
+ {
+  "file": "cable/test/missing_cable/000.png",
+  "defect_type": "missing_cable",
+  "label": 1,
+  "score": 3.5805,
+  "nok": true
+ },
+ {
+  "file": "cable/test/missing_cable/001.png",
+  "defect_type": "missing_cable",
+  "label": 1,
+  "score": 3.589,
+  "nok": true
+ },
+ {
+  "file": "cable/test/missing_cable/002.png",
+  "defect_type": "missing_cable",
+  "label": 1,
+  "score": 3.6251,
+  "nok": true
+ },
+ {
+  "file": "cable/test/missing_cable/003.png",
+  "defect_type": "missing_cable",
+  "label": 1,
+  "score": 3.6532,
+  "nok": true
+ },
+ {
+  "file": "cable/test/missing_cable/004.png",
+  "defect_type": "missing_cable",
+  "label": 1,
+  "score": 3.6342,
+  "nok": true
+ },
+ {
+  "file": "cable/test/missing_cable/005.png",
+  "defect_type": "missing_cable",
+  "label": 1,
+  "score": 3.5734,
+  "nok": true
+ },
+ {
+  "file": "cable/test/missing_cable/006.png",
+  "defect_type": "missing_cable",
+  "label": 1,
+  "score": 3.7672,
+  "nok": true
+ },
+ {
+  "file": "cable/test/missing_cable/007.png",
+  "defect_type": "missing_cable",
+  "label": 1,
+  "score": 3.6338,
+  "nok": true
+ },
+ {
+  "file": "cable/test/missing_cable/008.png",
+  "defect_type": "missing_cable",
+  "label": 1,
+  "score": 3.6324,
+  "nok": true
+ },
+ {
+  "file": "cable/test/missing_cable/009.png",
+  "defect_type": "missing_cable",
+  "label": 1,
+  "score": 3.606,
+  "nok": true
+ },
+ {
+  "file": "cable/test/missing_cable/010.png",
+  "defect_type": "missing_cable",
+  "label": 1,
+  "score": 3.644,
+  "nok": true
+ },
+ {
+  "file": "cable/test/missing_cable/011.png",
+  "defect_type": "missing_cable",
+  "label": 1,
+  "score": 3.5766,
+  "nok": true
+ },
+ {
+  "file": "cable/test/missing_wire/000.png",
+  "defect_type": "missing_wire",
+  "label": 1,
+  "score": 2.5784,
+  "nok": true
+ },
+ {
+  "file": "cable/test/missing_wire/001.png",
+  "defect_type": "missing_wire",
+  "label": 1,
+  "score": 3.1811,
+  "nok": true
+ },
+ {
+  "file": "cable/test/missing_wire/002.png",
+  "defect_type": "missing_wire",
+  "label": 1,
+  "score": 2.9694,
+  "nok": true
+ },
+ {
+  "file": "cable/test/missing_wire/003.png",
+  "defect_type": "missing_wire",
+  "label": 1,
+  "score": 3.3844,
+  "nok": true
+ },
+ {
+  "file": "cable/test/missing_wire/004.png",
+  "defect_type": "missing_wire",
+  "label": 1,
+  "score": 3.2709,
+  "nok": true
+ },
+ {
+  "file": "cable/test/missing_wire/005.png",
+  "defect_type": "missing_wire",
+  "label": 1,
+  "score": 3.2337,
+  "nok": true
+ },
+ {
+  "file": "cable/test/missing_wire/006.png",
+  "defect_type": "missing_wire",
+  "label": 1,
+  "score": 3.1513,
+  "nok": true
+ },
+ {
+  "file": "cable/test/missing_wire/007.png",
+  "defect_type": "missing_wire",
+  "label": 1,
+  "score": 2.9322,
+  "nok": true
+ },
+ {
+  "file": "cable/test/missing_wire/008.png",
+  "defect_type": "missing_wire",
+  "label": 1,
+  "score": 3.2353,
+  "nok": true
+ },
+ {
+  "file": "cable/test/missing_wire/009.png",
+  "defect_type": "missing_wire",
+  "label": 1,
+  "score": 3.2623,
+  "nok": true
+ },
+ {
+  "file": "cable/test/poke_insulation/000.png",
+  "defect_type": "poke_insulation",
+  "label": 1,
+  "score": 2.7751,
+  "nok": true
+ },
+ {
+  "file": "cable/test/poke_insulation/001.png",
+  "defect_type": "poke_insulation",
+  "label": 1,
+  "score": 2.9778,
+  "nok": true
+ },
+ {
+  "file": "cable/test/poke_insulation/002.png",
+  "defect_type": "poke_insulation",
+  "label": 1,
+  "score": 2.4715,
+  "nok": false
+ },
+ {
+  "file": "cable/test/poke_insulation/003.png",
+  "defect_type": "poke_insulation",
+  "label": 1,
+  "score": 2.5807,
+  "nok": true
+ },
+ {
+  "file": "cable/test/poke_insulation/004.png",
+  "defect_type": "poke_insulation",
+  "label": 1,
+  "score": 2.5753,
+  "nok": true
+ },
+ {
+  "file": "cable/test/poke_insulation/005.png",
+  "defect_type": "poke_insulation",
+  "label": 1,
+  "score": 3.0813,
+  "nok": true
+ },
+ {
+  "file": "cable/test/poke_insulation/006.png",
+  "defect_type": "poke_insulation",
+  "label": 1,
+  "score": 2.6136,
+  "nok": true
+ },
+ {
+  "file": "cable/test/poke_insulation/007.png",
+  "defect_type": "poke_insulation",
+  "label": 1,
+  "score": 2.7276,
+  "nok": true
+ },
+ {
+  "file": "cable/test/poke_insulation/008.png",
+  "defect_type": "poke_insulation",
+  "label": 1,
+  "score": 2.849,
+  "nok": true
+ },
+ {
+  "file": "cable/test/poke_insulation/009.png",
+  "defect_type": "poke_insulation",
+  "label": 1,
+  "score": 2.7683,
+  "nok": true
+ }
+]
