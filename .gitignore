@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.env
+
+# Dataset and trained models: rebuilt locally (MVTec AD licence, ~110 MB per model)
+data/
+models/
+*.pt
+*.onnx
+*.onnx.data

@@ -1,0 +1,1026 @@
+{
+ "generated_at": "2026-12-25T22:06:30Z",
+ "method": "PatchCore",
+ "backbone": "wide_resnet50_2",
+ "image_size": 256,
+ "coreset_ratio": 0.01,
+ "dataset": "MVTec AD (CC BY-NC-SA 4.0)",
+ "environment": {
+  "torch": "2.16.0+cpu",
+  "python": "3.12.10",
+  "cpu": "12th Gen Intel(R) Core(TM) i5-12500H"
+ },
+ "mean": {
+  "image_auroc": 0.9834,
+  "pixel_auroc": 0.9742,
+  "accuracy": 0.9063,
+  "precision": 0.9506,
+  "recall": 0.9276,
+  "f1": 0.9343
+ },
+ "categories": {
+  "screw": {
+   "category": "screw",
+   "label": "Vis",
+   "train": {
+    "fit_images": 272,
+    "calibration_images": 48,
+    "patches": 278528,
+    "bank_size": 2785,
+    "feature_dim": 1536,
+    "grid": [
+     32,
+     32
+    ],
+    "feature_seconds": 62.8,
+    "total_seconds": 210.7
+   },
+   "test": {
+    "images": 160,
+    "good": 41,
+    "defective": 119
+   },
+   "image_auroc": 0.9475,
+   "pixel_auroc": 0.9778,
+   "threshold": {
+    "rule": "moyenne + 3σ des pièces de calibration",
+    "value": 1.7577,
+    "mean": 1.6186,
+    "std": 0.0464
+   },
+   "at_threshold": {
+    "accuracy": 0.8063,
+    "precision": 0.9681,
+    "recall": 0.7647,
+    "f1": 0.8545,
+    "specificity": 0.9268,
+    "confusion": {
+     "tn": 38,
+     "fp": 3,
+     "fn": 28,
+     "tp": 91
+    }
+   },
+   "per_type": {
+    "good": {
+     "n": 41,
+     "correct": 38,
+     "rate": 0.9268,
+     "label": "Conforme"
+    },
+    "manipulated_front": {
+     "n": 24,
+     "correct": 14,
+     "rate": 0.5833,
+     "label": "Pointe déformée"
+    },
+    "scratch_head": {
+     "n": 24,
+     "correct": 19,
+     "rate": 0.7917,
+     "label": "Rayure tête"
+    },
+    "scratch_neck": {
+     "n": 25,
+     "correct": 24,
+     "rate": 0.96,
+     "label": "Rayure col"
+    },
+    "thread_side": {
+     "n": 23,
+     "correct": 12,
+     "rate": 0.5217,
+     "label": "Filet abîmé (côté)"
+    },
+    "thread_top": {
+     "n": 23,
+     "correct": 22,
+     "rate": 0.9565,
+     "label": "Filet abîmé (dessus)"
+    }
+   },
+   "roc": {
+    "fpr": [
+     0.0,
+     0.0169,
+     0.0339,
+     0.0508,
+     0.0678,
+     0.0847,
+     0.1017,
+     0.1186,
+     0.1356,
+     0.1525,
+     0.1695,
+     0.1864,
+     0.2034,
+     0.2203,
+     0.2373,
+     0.2542,
+     0.2712,
+     0.2881,
+     0.3051,
+     0.322,
+     0.339,
+     0.3559,
+     0.3729,
+     0.3898,
+     0.4068,
+     0.4237,
+     0.4407,
+     0.4576,
+     0.4746,
+     0.4915,
+     0.5085,
+     0.5254,
+     0.5424,
+     0.5593,
+     0.5763,
+     0.5932,
+     0.6102,
+     0.6271,
+     0.6441,
+     0.661,
+     0.678,
+     0.6949,
+     0.7119,
+     0.7288,
+     0.7458,
+     0.7627,
+     0.7797,
+     0.7966,
+     0.8136,
+     0.8305,
+     0.8475,
+     0.8644,
+     0.8814,
+     0.8983,
+     0.9153,
+     0.9322,
+     0.9492,
+     0.9661,
+     0.9831,
+     1.0
+    ],
+    "tpr": [
+     0.5462,
+     0.5462,
+     0.7479,
+     0.7479,
+     0.7479,
+     0.8403,
+     0.8655,
+     0.8655,
+     0.8739,
+     0.916,
+     0.916,
+     0.9244,
+     0.9328,
+     0.9412,
+     0.9412,
+     0.9412,
+     0.9496,
+     0.9496,
+     0.958,
+     0.958,
+     0.958,
+     0.958,
+     0.958,
+     0.958,
+     0.958,
+     0.9664,
+     0.9748,
+     0.9748,
+     0.9748,
+     0.9748,
+     0.9748,
+     0.9832,
+     0.9916,
+     0.9916,
+     0.9916,
+     0.9916,
+     0.9916,
+     0.9916,
+     0.9916,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "latency": {
+    "median_ms": 304.4,
+    "p90_ms": 313.6,
+    "images": 30,
+    "threads": 12,
+    "device": "cpu",
+    "backend": "torch",
+    "source": "scripts/latency.py (reports/latency.json)"
+   },
+   "eval_seconds": 61.7,
+   "examples": [
+    {
+     "name": "scratch_neck_001",
+     "defect_type": "scratch_neck",
+     "score": 2.5542
+    },
+    {
+     "name": "thread_top_007",
+     "defect_type": "thread_top",
+     "score": 2.4398
+    },
+    {
+     "name": "scratch_head_011",
+     "defect_type": "scratch_head",
+     "score": 2.2306
+    },
+    {
+     "name": "thread_side_007",
+     "defect_type": "thread_side",
+     "score": 2.0563
+    },
+    {
+     "name": "manipulated_front_003",
+     "defect_type": "manipulated_front",
+     "score": 2.0453
+    },
+    {
+     "name": "good_039",
+     "defect_type": "good",
+     "score": 1.6192
+    }
+   ]
+  },
+  "metal_nut": {
+   "category": "metal_nut",
+   "label": "Écrou",
+   "train": {
+    "fit_images": 187,
+    "calibration_images": 33,
+    "patches": 191488,
+    "bank_size": 1914,
+    "feature_dim": 1536,
+    "grid": [
+     32,
+     32
+    ],
+    "feature_seconds": 64.4,
+    "total_seconds": 135.7
+   },
+   "test": {
+    "images": 115,
+    "good": 22,
+    "defective": 93
+   },
+   "image_auroc": 1.0,
+   "pixel_auroc": 0.9894,
+   "threshold": {
+    "rule": "moyenne + 3σ des pièces de calibration",
+    "value": 2.2815,
+    "mean": 2.0721,
+    "std": 0.0698
+   },
+   "at_threshold": {
+    "accuracy": 0.9913,
+    "precision": 0.9894,
+    "recall": 1.0,
+    "f1": 0.9947,
+    "specificity": 0.9545,
+    "confusion": {
+     "tn": 21,
+     "fp": 1,
+     "fn": 0,
+     "tp": 93
+    }
+   },
+   "per_type": {
+    "bent": {
+     "n": 25,
+     "correct": 25,
+     "rate": 1.0,
+     "label": "Déformé"
+    },
+    "color": {
+     "n": 22,
+     "correct": 22,
+     "rate": 1.0,
+     "label": "Tache / couleur"
+    },
+    "flip": {
+     "n": 23,
+     "correct": 23,
+     "rate": 1.0,
+     "label": "Pièce retournée"
+    },
+    "good": {
+     "n": 22,
+     "correct": 21,
+     "rate": 0.9545,
+     "label": "Conforme"
+    },
+    "scratch": {
+     "n": 23,
+     "correct": 23,
+     "rate": 1.0,
+     "label": "Rayure"
+    }
+   },
+   "roc": {
+    "fpr": [
+     0.0,
+     0.0169,
+     0.0339,
+     0.0508,
+     0.0678,
+     0.0847,
+     0.1017,
+     0.1186,
+     0.1356,
+     0.1525,
+     0.1695,
+     0.1864,
+     0.2034,
+     0.2203,
+     0.2373,
+     0.2542,
+     0.2712,
+     0.2881,
+     0.3051,
+     0.322,
+     0.339,
+     0.3559,
+     0.3729,
+     0.3898,
+     0.4068,
+     0.4237,
+     0.4407,
+     0.4576,
+     0.4746,
+     0.4915,
+     0.5085,
+     0.5254,
+     0.5424,
+     0.5593,
+     0.5763,
+     0.5932,
+     0.6102,
+     0.6271,
+     0.6441,
+     0.661,
+     0.678,
+     0.6949,
+     0.7119,
+     0.7288,
+     0.7458,
+     0.7627,
+     0.7797,
+     0.7966,
+     0.8136,
+     0.8305,
+     0.8475,
+     0.8644,
+     0.8814,
+     0.8983,
+     0.9153,
+     0.9322,
+     0.9492,
+     0.9661,
+     0.9831,
+     1.0
+    ],
+    "tpr": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "latency": {
+    "median_ms": 280.3,
+    "p90_ms": 289.9,
+    "images": 30,
+    "threads": 12,
+    "device": "cpu",
+    "backend": "torch",
+    "source": "scripts/latency.py (reports/latency.json)"
+   },
+   "eval_seconds": 47.2,
+   "examples": [
+    {
+     "name": "flip_011",
+     "defect_type": "flip",
+     "score": 3.4186
+    },
+    {
+     "name": "color_003",
+     "defect_type": "color",
+     "score": 3.343
+    },
+    {
+     "name": "bent_010",
+     "defect_type": "bent",
+     "score": 3.2511
+    },
+    {
+     "name": "scratch_018",
+     "defect_type": "scratch",
+     "score": 3.0504
+    },
+    {
+     "name": "good_005",
+     "defect_type": "good",
+     "score": 2.0775
+    }
+   ]
+  },
+  "cable": {
+   "category": "cable",
+   "label": "Câble",
+   "train": {
+    "fit_images": 190,
+    "calibration_images": 34,
+    "patches": 194560,
+    "bank_size": 1945,
+    "feature_dim": 1536,
+    "grid": [
+     32,
+     32
+    ],
+    "feature_seconds": 74.0,
+    "total_seconds": 143.6
+   },
+   "test": {
+    "images": 150,
+    "good": 58,
+    "defective": 92
+   },
+   "image_auroc": 0.9985,
+   "pixel_auroc": 0.988,
+   "threshold": {
+    "rule": "moyenne + 3σ des pièces de calibration",
+    "value": 2.5745,
+    "mean": 2.3403,
+    "std": 0.0781
+   },
+   "at_threshold": {
+    "accuracy": 0.9667,
+    "precision": 1.0,
+    "recall": 0.9457,
+    "f1": 0.9721,
+    "specificity": 1.0,
+    "confusion": {
+     "tn": 58,
+     "fp": 0,
+     "fn": 5,
+     "tp": 87
+    }
+   },
+   "per_type": {
+    "bent_wire": {
+     "n": 13,
+     "correct": 13,
+     "rate": 1.0,
+     "label": "Fil tordu"
+    },
+    "cable_swap": {
+     "n": 12,
+     "correct": 8,
+     "rate": 0.6667,
+     "label": "Conducteurs inversés"
+    },
+    "combined": {
+     "n": 11,
+     "correct": 11,
+     "rate": 1.0,
+     "label": "Défauts combinés"
+    },
+    "cut_inner_insulation": {
+     "n": 14,
+     "correct": 14,
+     "rate": 1.0,
+     "label": "Isolant interne coupé"
+    },
+    "cut_outer_insulation": {
+     "n": 10,
+     "correct": 10,
+     "rate": 1.0,
+     "label": "Isolant externe coupé"
+    },
+    "good": {
+     "n": 58,
+     "correct": 58,
+     "rate": 1.0,
+     "label": "Conforme"
+    },
+    "missing_cable": {
+     "n": 12,
+     "correct": 12,
+     "rate": 1.0,
+     "label": "Conducteur manquant"
+    },
+    "missing_wire": {
+     "n": 10,
+     "correct": 10,
+     "rate": 1.0,
+     "label": "Fil manquant"
+    },
+    "poke_insulation": {
+     "n": 10,
+     "correct": 9,
+     "rate": 0.9,
+     "label": "Isolant percé"
+    }
+   },
+   "roc": {
+    "fpr": [
+     0.0,
+     0.0169,
+     0.0339,
+     0.0508,
+     0.0678,
+     0.0847,
+     0.1017,
+     0.1186,
+     0.1356,
+     0.1525,
+     0.1695,
+     0.1864,
+     0.2034,
+     0.2203,
+     0.2373,
+     0.2542,
+     0.2712,
+     0.2881,
+     0.3051,
+     0.322,
+     0.339,
+     0.3559,
+     0.3729,
+     0.3898,
+     0.4068,
+     0.4237,
+     0.4407,
+     0.4576,
+     0.4746,
+     0.4915,
+     0.5085,
+     0.5254,
+     0.5424,
+     0.5593,
+     0.5763,
+     0.5932,
+     0.6102,
+     0.6271,
+     0.6441,
+     0.661,
+     0.678,
+     0.6949,
+     0.7119,
+     0.7288,
+     0.7458,
+     0.7627,
+     0.7797,
+     0.7966,
+     0.8136,
+     0.8305,
+     0.8475,
+     0.8644,
+     0.8814,
+     0.8983,
+     0.9153,
+     0.9322,
+     0.9492,
+     0.9661,
+     0.9831,
+     1.0
+    ],
+    "tpr": [
+     0.9783,
+     0.9783,
+     0.9783,
+     0.9783,
+     0.9891,
+     0.9891,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "latency": {
+    "median_ms": 291.0,
+    "p90_ms": 310.2,
+    "images": 30,
+    "threads": 12,
+    "device": "cpu",
+    "backend": "torch",
+    "source": "scripts/latency.py (reports/latency.json)"
+   },
+   "eval_seconds": 61.8,
+   "examples": [
+    {
+     "name": "bent_wire_011",
+     "defect_type": "bent_wire",
+     "score": 4.191
+    },
+    {
+     "name": "combined_008",
+     "defect_type": "combined",
+     "score": 4.0895
+    },
+    {
+     "name": "missing_cable_006",
+     "defect_type": "missing_cable",
+     "score": 3.7672
+    },
+    {
+     "name": "missing_wire_003",
+     "defect_type": "missing_wire",
+     "score": 3.3844
+    },
+    {
+     "name": "cut_inner_insulation_011",
+     "defect_type": "cut_inner_insulation",
+     "score": 3.3676
+    },
+    {
+     "name": "good_001",
+     "defect_type": "good",
+     "score": 2.3415
+    }
+   ]
+  },
+  "wood": {
+   "category": "wood",
+   "label": "Bois",
+   "train": {
+    "fit_images": 210,
+    "calibration_images": 37,
+    "patches": 215040,
+    "bank_size": 2150,
+    "feature_dim": 1536,
+    "grid": [
+     32,
+     32
+    ],
+    "feature_seconds": 81.9,
+    "total_seconds": 185.2
+   },
+   "test": {
+    "images": 79,
+    "good": 19,
+    "defective": 60
+   },
+   "image_auroc": 0.9877,
+   "pixel_auroc": 0.9416,
+   "threshold": {
+    "rule": "moyenne + 3σ des pièces de calibration",
+    "value": 1.8435,
+    "mean": 1.6991,
+    "std": 0.0481
+   },
+   "at_threshold": {
+    "accuracy": 0.8608,
+    "precision": 0.8451,
+    "recall": 1.0,
+    "f1": 0.916,
+    "specificity": 0.4211,
+    "confusion": {
+     "tn": 8,
+     "fp": 11,
+     "fn": 0,
+     "tp": 60
+    }
+   },
+   "per_type": {
+    "color": {
+     "n": 8,
+     "correct": 8,
+     "rate": 1.0,
+     "label": "Tache / couleur"
+    },
+    "combined": {
+     "n": 11,
+     "correct": 11,
+     "rate": 1.0,
+     "label": "Défauts combinés"
+    },
+    "good": {
+     "n": 19,
+     "correct": 8,
+     "rate": 0.4211,
+     "label": "Conforme"
+    },
+    "hole": {
+     "n": 10,
+     "correct": 10,
+     "rate": 1.0,
+     "label": "Trou"
+    },
+    "liquid": {
+     "n": 10,
+     "correct": 10,
+     "rate": 1.0,
+     "label": "Tache de liquide"
+    },
+    "scratch": {
+     "n": 21,
+     "correct": 21,
+     "rate": 1.0,
+     "label": "Rayure"
+    }
+   },
+   "roc": {
+    "fpr": [
+     0.0,
+     0.0169,
+     0.0339,
+     0.0508,
+     0.0678,
+     0.0847,
+     0.1017,
+     0.1186,
+     0.1356,
+     0.1525,
+     0.1695,
+     0.1864,
+     0.2034,
+     0.2203,
+     0.2373,
+     0.2542,
+     0.2712,
+     0.2881,
+     0.3051,
+     0.322,
+     0.339,
+     0.3559,
+     0.3729,
+     0.3898,
+     0.4068,
+     0.4237,
+     0.4407,
+     0.4576,
+     0.4746,
+     0.4915,
+     0.5085,
+     0.5254,
+     0.5424,
+     0.5593,
+     0.5763,
+     0.5932,
+     0.6102,
+     0.6271,
+     0.6441,
+     0.661,
+     0.678,
+     0.6949,
+     0.7119,
+     0.7288,
+     0.7458,
+     0.7627,
+     0.7797,
+     0.7966,
+     0.8136,
+     0.8305,
+     0.8475,
+     0.8644,
+     0.8814,
+     0.8983,
+     0.9153,
+     0.9322,
+     0.9492,
+     0.9661,
+     0.9831,
+     1.0
+    ],
+    "tpr": [
+     0.9333,
+     0.9333,
+     0.9333,
+     0.9333,
+     0.9667,
+     0.9667,
+     0.9667,
+     0.9667,
+     0.9667,
+     0.9667,
+     0.9833,
+     0.9833,
+     0.9833,
+     0.9833,
+     0.9833,
+     0.9833,
+     0.9833,
+     0.9833,
+     0.9833,
+     0.9833,
+     0.9833,
+     0.9833,
+     0.9833,
+     0.9833,
+     0.9833,
+     0.9833,
+     0.9833,
+     0.9833,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "latency": {
+    "median_ms": 290.6,
+    "p90_ms": 298.4,
+    "images": 30,
+    "threads": 12,
+    "device": "cpu",
+    "backend": "torch",
+    "source": "scripts/latency.py (reports/latency.json)"
+   },
+   "eval_seconds": 28.9,
+   "examples": [
+    {
+     "name": "combined_010",
+     "defect_type": "combined",
+     "score": 3.585
+    },
+    {
+     "name": "hole_000",
+     "defect_type": "hole",
+     "score": 3.458
+    },
+    {
+     "name": "liquid_008",
+     "defect_type": "liquid",
+     "score": 3.3412
+    },
+    {
+     "name": "color_007",
+     "defect_type": "color",
+     "score": 3.2046
+    },
+    {
+     "name": "scratch_008",
+     "defect_type": "scratch",
+     "score": 3.0781
+    },
+    {
+     "name": "good_001",
+     "defect_type": "good",
+     "score": 1.6837
+    }
+   ]
+  }
+ }
+}
