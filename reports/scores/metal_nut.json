@@ -1,0 +1,807 @@
+[
+ {
+  "file": "metal_nut/test/bent/000.png",
+  "defect_type": "bent",
+  "label": 1,
+  "score": 3.0689,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/bent/001.png",
+  "defect_type": "bent",
+  "label": 1,
+  "score": 2.7924,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/bent/002.png",
+  "defect_type": "bent",
+  "label": 1,
+  "score": 2.8995,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/bent/003.png",
+  "defect_type": "bent",
+  "label": 1,
+  "score": 2.9771,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/bent/004.png",
+  "defect_type": "bent",
+  "label": 1,
+  "score": 2.8651,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/bent/005.png",
+  "defect_type": "bent",
+  "label": 1,
+  "score": 3.1339,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/bent/006.png",
+  "defect_type": "bent",
+  "label": 1,
+  "score": 2.5598,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/bent/007.png",
+  "defect_type": "bent",
+  "label": 1,
+  "score": 2.3108,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/bent/008.png",
+  "defect_type": "bent",
+  "label": 1,
+  "score": 2.7905,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/bent/009.png",
+  "defect_type": "bent",
+  "label": 1,
+  "score": 3.0498,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/bent/010.png",
+  "defect_type": "bent",
+  "label": 1,
+  "score": 3.2511,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/bent/011.png",
+  "defect_type": "bent",
+  "label": 1,
+  "score": 3.1361,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/bent/012.png",
+  "defect_type": "bent",
+  "label": 1,
+  "score": 2.9136,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/bent/013.png",
+  "defect_type": "bent",
+  "label": 1,
+  "score": 2.7802,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/bent/014.png",
+  "defect_type": "bent",
+  "label": 1,
+  "score": 2.787,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/bent/015.png",
+  "defect_type": "bent",
+  "label": 1,
+  "score": 2.7436,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/bent/016.png",
+  "defect_type": "bent",
+  "label": 1,
+  "score": 2.9191,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/bent/017.png",
+  "defect_type": "bent",
+  "label": 1,
+  "score": 3.093,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/bent/018.png",
+  "defect_type": "bent",
+  "label": 1,
+  "score": 2.8533,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/bent/019.png",
+  "defect_type": "bent",
+  "label": 1,
+  "score": 2.8639,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/bent/020.png",
+  "defect_type": "bent",
+  "label": 1,
+  "score": 2.972,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/bent/021.png",
+  "defect_type": "bent",
+  "label": 1,
+  "score": 3.1635,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/bent/022.png",
+  "defect_type": "bent",
+  "label": 1,
+  "score": 2.6179,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/bent/023.png",
+  "defect_type": "bent",
+  "label": 1,
+  "score": 2.813,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/bent/024.png",
+  "defect_type": "bent",
+  "label": 1,
+  "score": 2.9565,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/color/000.png",
+  "defect_type": "color",
+  "label": 1,
+  "score": 2.5795,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/color/001.png",
+  "defect_type": "color",
+  "label": 1,
+  "score": 2.7099,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/color/002.png",
+  "defect_type": "color",
+  "label": 1,
+  "score": 3.0203,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/color/003.png",
+  "defect_type": "color",
+  "label": 1,
+  "score": 3.343,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/color/004.png",
+  "defect_type": "color",
+  "label": 1,
+  "score": 2.3946,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/color/005.png",
+  "defect_type": "color",
+  "label": 1,
+  "score": 2.5315,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/color/006.png",
+  "defect_type": "color",
+  "label": 1,
+  "score": 2.7564,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/color/007.png",
+  "defect_type": "color",
+  "label": 1,
+  "score": 3.0838,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/color/008.png",
+  "defect_type": "color",
+  "label": 1,
+  "score": 3.0194,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/color/009.png",
+  "defect_type": "color",
+  "label": 1,
+  "score": 3.108,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/color/010.png",
+  "defect_type": "color",
+  "label": 1,
+  "score": 2.8653,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/color/011.png",
+  "defect_type": "color",
+  "label": 1,
+  "score": 3.1512,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/color/012.png",
+  "defect_type": "color",
+  "label": 1,
+  "score": 2.8708,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/color/013.png",
+  "defect_type": "color",
+  "label": 1,
+  "score": 2.9836,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/color/014.png",
+  "defect_type": "color",
+  "label": 1,
+  "score": 3.2774,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/color/015.png",
+  "defect_type": "color",
+  "label": 1,
+  "score": 2.7915,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/color/016.png",
+  "defect_type": "color",
+  "label": 1,
+  "score": 2.8307,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/color/017.png",
+  "defect_type": "color",
+  "label": 1,
+  "score": 2.7601,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/color/018.png",
+  "defect_type": "color",
+  "label": 1,
+  "score": 2.6348,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/color/019.png",
+  "defect_type": "color",
+  "label": 1,
+  "score": 2.7409,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/color/020.png",
+  "defect_type": "color",
+  "label": 1,
+  "score": 3.1164,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/color/021.png",
+  "defect_type": "color",
+  "label": 1,
+  "score": 2.99,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/flip/000.png",
+  "defect_type": "flip",
+  "label": 1,
+  "score": 3.2776,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/flip/001.png",
+  "defect_type": "flip",
+  "label": 1,
+  "score": 3.3999,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/flip/002.png",
+  "defect_type": "flip",
+  "label": 1,
+  "score": 3.2046,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/flip/003.png",
+  "defect_type": "flip",
+  "label": 1,
+  "score": 3.1105,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/flip/004.png",
+  "defect_type": "flip",
+  "label": 1,
+  "score": 3.2566,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/flip/005.png",
+  "defect_type": "flip",
+  "label": 1,
+  "score": 3.2634,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/flip/006.png",
+  "defect_type": "flip",
+  "label": 1,
+  "score": 3.1896,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/flip/007.png",
+  "defect_type": "flip",
+  "label": 1,
+  "score": 3.2175,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/flip/008.png",
+  "defect_type": "flip",
+  "label": 1,
+  "score": 3.2636,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/flip/009.png",
+  "defect_type": "flip",
+  "label": 1,
+  "score": 3.214,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/flip/010.png",
+  "defect_type": "flip",
+  "label": 1,
+  "score": 3.1861,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/flip/011.png",
+  "defect_type": "flip",
+  "label": 1,
+  "score": 3.4186,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/flip/012.png",
+  "defect_type": "flip",
+  "label": 1,
+  "score": 3.2516,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/flip/013.png",
+  "defect_type": "flip",
+  "label": 1,
+  "score": 3.2237,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/flip/014.png",
+  "defect_type": "flip",
+  "label": 1,
+  "score": 3.2692,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/flip/015.png",
+  "defect_type": "flip",
+  "label": 1,
+  "score": 3.2986,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/flip/016.png",
+  "defect_type": "flip",
+  "label": 1,
+  "score": 3.155,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/flip/017.png",
+  "defect_type": "flip",
+  "label": 1,
+  "score": 3.1097,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/flip/018.png",
+  "defect_type": "flip",
+  "label": 1,
+  "score": 3.1655,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/flip/019.png",
+  "defect_type": "flip",
+  "label": 1,
+  "score": 3.2461,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/flip/020.png",
+  "defect_type": "flip",
+  "label": 1,
+  "score": 3.1942,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/flip/021.png",
+  "defect_type": "flip",
+  "label": 1,
+  "score": 3.0681,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/flip/022.png",
+  "defect_type": "flip",
+  "label": 1,
+  "score": 3.1204,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/good/000.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.0633,
+  "nok": false
+ },
+ {
+  "file": "metal_nut/test/good/001.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 1.982,
+  "nok": false
+ },
+ {
+  "file": "metal_nut/test/good/002.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.186,
+  "nok": false
+ },
+ {
+  "file": "metal_nut/test/good/003.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.046,
+  "nok": false
+ },
+ {
+  "file": "metal_nut/test/good/004.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.0235,
+  "nok": false
+ },
+ {
+  "file": "metal_nut/test/good/005.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.0775,
+  "nok": false
+ },
+ {
+  "file": "metal_nut/test/good/006.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.1027,
+  "nok": false
+ },
+ {
+  "file": "metal_nut/test/good/007.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.2407,
+  "nok": false
+ },
+ {
+  "file": "metal_nut/test/good/008.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.2069,
+  "nok": false
+ },
+ {
+  "file": "metal_nut/test/good/009.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.1076,
+  "nok": false
+ },
+ {
+  "file": "metal_nut/test/good/010.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.1424,
+  "nok": false
+ },
+ {
+  "file": "metal_nut/test/good/011.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.113,
+  "nok": false
+ },
+ {
+  "file": "metal_nut/test/good/012.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.0778,
+  "nok": false
+ },
+ {
+  "file": "metal_nut/test/good/013.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.0821,
+  "nok": false
+ },
+ {
+  "file": "metal_nut/test/good/014.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.0621,
+  "nok": false
+ },
+ {
+  "file": "metal_nut/test/good/015.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.1454,
+  "nok": false
+ },
+ {
+  "file": "metal_nut/test/good/016.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.2886,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/good/017.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.0643,
+  "nok": false
+ },
+ {
+  "file": "metal_nut/test/good/018.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.0473,
+  "nok": false
+ },
+ {
+  "file": "metal_nut/test/good/019.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.0167,
+  "nok": false
+ },
+ {
+  "file": "metal_nut/test/good/020.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 2.013,
+  "nok": false
+ },
+ {
+  "file": "metal_nut/test/good/021.png",
+  "defect_type": "good",
+  "label": 0,
+  "score": 1.9463,
+  "nok": false
+ },
+ {
+  "file": "metal_nut/test/scratch/000.png",
+  "defect_type": "scratch",
+  "label": 1,
+  "score": 2.3142,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/scratch/001.png",
+  "defect_type": "scratch",
+  "label": 1,
+  "score": 2.4967,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/scratch/002.png",
+  "defect_type": "scratch",
+  "label": 1,
+  "score": 2.8879,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/scratch/003.png",
+  "defect_type": "scratch",
+  "label": 1,
+  "score": 2.7521,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/scratch/004.png",
+  "defect_type": "scratch",
+  "label": 1,
+  "score": 2.8618,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/scratch/005.png",
+  "defect_type": "scratch",
+  "label": 1,
+  "score": 2.8112,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/scratch/006.png",
+  "defect_type": "scratch",
+  "label": 1,
+  "score": 2.8043,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/scratch/007.png",
+  "defect_type": "scratch",
+  "label": 1,
+  "score": 3.0218,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/scratch/008.png",
+  "defect_type": "scratch",
+  "label": 1,
+  "score": 2.9663,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/scratch/009.png",
+  "defect_type": "scratch",
+  "label": 1,
+  "score": 2.8458,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/scratch/010.png",
+  "defect_type": "scratch",
+  "label": 1,
+  "score": 2.6822,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/scratch/011.png",
+  "defect_type": "scratch",
+  "label": 1,
+  "score": 2.8635,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/scratch/012.png",
+  "defect_type": "scratch",
+  "label": 1,
+  "score": 2.8158,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/scratch/013.png",
+  "defect_type": "scratch",
+  "label": 1,
+  "score": 2.9556,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/scratch/014.png",
+  "defect_type": "scratch",
+  "label": 1,
+  "score": 2.7376,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/scratch/015.png",
+  "defect_type": "scratch",
+  "label": 1,
+  "score": 3.0175,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/scratch/016.png",
+  "defect_type": "scratch",
+  "label": 1,
+  "score": 2.7904,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/scratch/017.png",
+  "defect_type": "scratch",
+  "label": 1,
+  "score": 2.798,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/scratch/018.png",
+  "defect_type": "scratch",
+  "label": 1,
+  "score": 3.0504,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/scratch/019.png",
+  "defect_type": "scratch",
+  "label": 1,
+  "score": 2.7187,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/scratch/020.png",
+  "defect_type": "scratch",
+  "label": 1,
+  "score": 2.3323,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/scratch/021.png",
+  "defect_type": "scratch",
+  "label": 1,
+  "score": 2.4114,
+  "nok": true
+ },
+ {
+  "file": "metal_nut/test/scratch/022.png",
+  "defect_type": "scratch",
+  "label": 1,
+  "score": 2.3515,
+  "nok": true
+ }
+]

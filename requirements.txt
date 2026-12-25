@@ -1,0 +1,12 @@
+# Runtime dependencies (Python 3.11+, tested with 3.12).
+# CPU-only PyTorch is much smaller: install it first with
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+torch>=2.5
+torchvision>=0.20
+numpy>=1.26
+pillow>=10.3
+opencv-python-headless>=4.9
+scikit-learn>=1.4
+fastapi>=0.115
+uvicorn>=0.30
+python-multipart>=0.0.9
